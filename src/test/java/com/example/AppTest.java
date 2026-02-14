@@ -8,4 +8,3 @@ public class AppTest {
  assertEquals(5, app.add(2, 3));
  }
 }
-C:\Users\batch1.VITUNIVERSITY\Desktop\mavenapp\src\test\java\com\example\AppTest.java
